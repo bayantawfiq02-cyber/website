@@ -1,0 +1,464 @@
+<!DOCTYPE HTML>
+<html lang="ar">
+<head>
+    <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>هول إن ون</title>
+</head>
+
+<body>
+    <header>
+        <div class="logo-container">
+ <img src="شعار هل ان ون.PNG" alt="شعار" class="logo"> 
+ <h1 class="company-name">هول إن ون</h1>
+
+    <div class="button-container">
+ <script>
+        function textToSpeech() {
+            // 1. الحصول على النص
+            // هنا، نحصل على النص من العنصر الذي يحمل الصنف 'active'.
+            const text = document.querySelector('.active').textContent;
+        
+            // 2. إنشاء كائن النطق
+            // ننشئ كائنًا يمثل النص الذي سيتم نطقه.
+            const speech = new SpeechSynthesisUtterance();
+        
+            // 3. تعيين النص واللغة
+            // نحدد النص الذي سيتم نطقه واللغة التي سيتم استخدامهما.
+            speech.text = text;
+            speech.lang = 'ar-SA'; // نحدد اللغة العربية السعودية
+        
+            // 4. بدء النطق
+            // نبدأ عملية النطق باستخدام واجهة برمجة تطبيقات تحويل النص إلى كلام في المتصفح.
+            window.speechSynthesis.speak(speech);
+        }
+        
+        function stopSpeech() {
+            // لإيقاف الكلام في أي وقت
+            window.speechSynthesis.cancel();
+        }
+        
+        // مثال: إضافة زر لتشغيل الدالة
+        const button = document.createElement('button');
+        button.textContent = 'تشغيل النص الصوتي';
+        button.onclick = textToSpeech;
+        document.body.appendChild(button);
+        
+        // مثال: إضافة زر لإيقاف الكلام
+        const stopButton = document.createElement('button');
+        stopButton.textContent = 'إيقاف النص الصوتي';
+        stopButton.onclick = stopSpeech;
+        document.body.appendChild(stopButton);
+    </script>
+
+    <button onclick="changeFontSize(1)">تكبير الخط</button>
+    <button onclick="changeFontSize(-1)">تصغير الخط</button>
+
+        <button class="back-button" onclick="showSection('home')">العودة إلى الرئيسية</button>
+        <button class="contrast-button" onclick="toggleHighContrast()">تغيير المظهر</button>
+
+    </div>
+        
+        <input type="text" id="searchInput" placeholder="ابحث هنا" />
+        <button class="green-button" onclick="searchContent()">بحث</button>
+    </div>
+    
+</div>
+
+        </div>
+    </header>
+
+    <nav>
+<a href="#" onclick="showSection('home')">الرئيسية</a>
+<a href="#" onclick="showSection('about')">نبذة عنا</a>
+<a href="#" onclick="showSection('resort')">المنتجع</a>
+<a href="#" onclick="showSection('facilities')">المرافق</a>
+<a href="#" onclick="showSection('packages')">الحزم</a>
+<a href="#" onclick="showSection('activities')">الأنشطة</a>
+<a href="#" onclick="showSection('Hotels')"> الفنادق</a>
+<a href="#" onclick="showSection('Restaurants')">المطاعم والمقاهي</a>
+<a href="#" onclick="showSection('store')">متجر للمحترفين</a>
+<a href="#" onclick="showSection('contact')">تواصلوا معنا</a>
+    </nav>
+   
+    <div class="container active" id="home">
+        <h2>مرحبًا بكم في هول إن ون</h2>
+
+        <h3> هول إن ون هو منتجع جولف متميز يقع في البرتغال، يضم مجموعة متنوعة من المرافق والخدمات الراقية التي تلبي احتياجات عشاق الجولف. يتوفر في المنتجع ثلاثة ملاعب جولف بما في ذلك ملعب "سي فيو" الشهير بالإضافة إلى ناديين ومرافق إقامة فاخرة في الفنادق يقدم المنتجع أيضًا مجموعة من المطاعم والمقاهي التي تقدم أشهى الأطباق بالإضافة إلى متجر للمحترفين
+
+لتعزيز تجربة الضيوف، يوفر المنتجع مجموعة متنوعة من الأنشطة، بما في ذلك ساحة تدريب مضاءة ودروس جولف متخصصة وكذلك خدمات المساعدة على حمل أدوات الجولف كما يقدم هول إن ون حزمًا متنوعة تناسب جميع الأذواق مما يتيح للزوار الاستمتاع بإقامة مريحة وتجربة جولف لا تُنسى
+ </h3>
+ <br>
+ <h2>لتعرف اكتر عن لعبة الجولف <a href="https://www.youtube.com/watch?v=QN9tDdokq_I&pp=ygU42YHZitiv2YrZiNmH2KfYqiDZgti12YrYsdipICDYudmGINmE2LnYqNipINin2YTYrNmI2YTZgSA%3D" target="-blank ">اضغط هنا </a>
+    <br>
+
+        <img src="رئيسية.avif" alt="منتجع هول إن ون" class="section-image"width="800" height="700" >
+    </div>
+
+    <div class="container" id="about">
+        <h2>من نحن ؟</h2>
+        <h2>هول إن ون هو منتجع جولف فاخر يقع في البرتغال ويتميز بتقديم مجموعة متنوعة من المرافق والخدمات التي تلبي احتياجات عشاق رياضة الجولف يتضمن المنتجع ثلاثة ملاعب جولف، بما في ذلك ملعب "سي فيو" الشهير بالإضافة إلى ناديين فنادق للإقامة مطاعم ومقاهي ومتجر متخصص للمحترفين كما يوفر المنتجع مجموعة من الأنشطة مثل ساحة تدريب مضاءة دروس جولف تدريب رقمي وخدمة مساعدة لحمل أدوات الجولف
+    
+            يهدف الموقع إلى تقديم معلومات شاملة عن المنتجع وخدماته بالإضافة إلى خيارات حزم مخصصة للإقامة والجولات تشمل هذه الحزم إقامة كاملة جولات في ملعب "سي فيو" علاوة على خصومات ومزايا إضافية.
+        </h2>
+          
+            <img src="نبذه عن هول ان ون.PNG" alt="نبذه" class="image" width="800" height="600">
+            <img src="نبذه عن هول ان ون 2.PNG" alt="نبذه" class="image" width="800" height="600">
+              </div>
+
+    <div class="container" id="resort">
+        <h2>المنتجع</h2>
+
+        <h3> منتجع هول إن ون في البرتغال هو وجهة مميزة لعشاق الجولف حيث يقع في موقع خلاب يطل على مناظر طبيعية رائعة يتميز المنتجع بثلاثة ملاعب جولف متميزة بما في ذلك ملعب "سي فيو" الشهير، ويحتوي على ناديين يوفران مجموعة متنوعة من الخدمات توفر خيارات الإقامة الفاخرة غرفًا وأجنحة مريحة مع إطلالات رائعة، بالإضافة إلى مجموعة من المطاعم والمقاهي التي تقدم أطباقًا محلية وعالمية. يقدم المنتجع العديد من الأنشطة مثل دروس الجولف والتدريب الرقمي ويضمن تصميمه العصري تجربة مريحة لجميع الزوار كما يوفر حزمًا متنوعة لتلبية احتياجات العملاء مما يجعل منه وجهة مثالية لقضاء عطلة لا تُنسى تجمع بين الرياضة والاسترخاء
+        </h3>   
+        <h3> تعتبر المنتجعات ملاذات من الهدوء والرفاهية حيث تلتقي الطبيعة الساحرة مع الراحة الفائقة في هذه الوجهات الرائعة يمكن للزائرين الهروب من ضغوط الحياة اليومية والاستمتاع بتجارب فريد        
+  </h3> 
+       <img src="منتجع1.PNG" alt=" المنتجع" class="section-image"width="800" height="600">
+        <img src="منتجع2.PNG" alt=" المنتجع" class="section-image"width="800" height="600">
+
+            <h3>
+                تتميز المنتجعات بتنوع أنشطتها من الاسترخاء على الشواطئ الرملية إلى ممارسة رياضات مائية مثيرة مما يوفر خيارات تناسب جميع الأذواق بالإضافة إلى ذلك توفر المطاعم الفاخرة أطباقًا شهية تجمع بين النكهات المحلية والعالمية مما يجعل كل وجبة تجربة لا تُنسى </h3> 
+               
+                <h3>
+                    تصميم المنتجعات يعكس الذوق الرفيع، مع مساحات خضراء منسقة وأجواء دافئة، مما يخلق بيئة مثالية للاسترخاء والتأمل. إن زيارة منتجع تعني الانغماس في لحظات من السعادة حيث يمكن للزوار إعادة شحن طاقتهم والتمتع باللحظات الجميلة مع العائلة والأصدقاء  </h3>   
+               
+                    <h3>
+                        باختصار، تعد المنتجعات تجسيدًا للرفاهية والراحة حيث تترك كل زيارة انطباعًا دائمًا في قلوب الزوار مما يجعلها الوجهة المثالية للراحة والاستجمام.
+                    </h3>   
+       
+
+        <img src="منتجع3.PNG" alt=" المنتجع" class="section-image"width="800" height="600">
+        <img src="منتجع4.PNG" alt=" المنتجع" class="section-image"width="800" height="600">
+   
+    </div>
+
+    <div class="container" id="facilities">
+            <h2>المرافق</h2>
+            <h2>ملاعب الجولف </h2>
+            <h2> ملعب "سي فيو" الشهير </h2>
+                <h2>   يُعتبر ملعب "سي فيو" من أبرز ملاعب الجولف في المنطقة حيث يمتاز بتصميمه الفريد وموقعه المذهل يمتد الملعب على مساحات واسعة ويقدم مناظر طبيعية خلابة للمحيط مما يجعله وجهة مثالية لعشاق الجولف</h2>
+</h2>
+            <h2>ميزات الملعب: </h2>
+        <h2>        تصميم احترافي تم تصميم الملعب بواسطة مصممين مشهورين مما يضمن تحديات ممتعة للاعبين من جميع المستويات </h2>
+    <h2>    مناظر طبيعية يوفر الملعب إطلالات رائعة على البحر مما يعزز تجربة اللعب </h2>
+<h2>مرافق متكاملة تشمل منطقة تدريب وملعب صغير ومرافق استراحة</h2>
+
+            <img src="سي فيو1.jpg" alt="ملعب سي فيو" class="section-image"width="700" height="600">
+            <h2> الملاعب الأخرى  </h2>
+            <h2>  بالإضافة إلى ملعب "سي فيو"، يضم المنتجع ملعبين آخرين يتسمان بتصميمات فريدة وتحديات متنوعة، مما يتيح للزوار تجربة مختلفة في كل مرة يلعبون فيها</h2>
+            <h2>ميزات الملعب: </h2>
+        <h2>  تحديات متنوعة: كل ملعب يقدم مزيجًا من الفتحات السهلة والصعبة، مما يمنح اللاعبين فرصة لتطوير مهاراتهم</h2>
+    <h2> مرافق تدريب: تشمل الملاعب ساحة تدريب مجهزة بأحدث التقنيات، مما يساعد اللاعبين على تحسين أدائهم</h2>
+    <img src="ملعب1.jpg" alt="ملعب " class="section-image"width="800" height="600">
+    <img src="ملعب2.jpg" alt="ملعب " class="section-image"width="800" height="600">   
+
+
+            <h2>     النادي الأول للرجال نحن نقدم لكم ناديًا مخصصًا للرجال حيث يجتمع الاحتراف مع الأجواء المفعمة بالحيوية يضم هذا النادي مجموعة متنوعة من المعدات الرياضية الحديثة ومساحات واسعة للتدريب          </h2>
+            <h2>مميزات نادي الرجال </h2>
+            <h2>مدربون محترفون: فريق من المدربين المعتمدين جاهزون لمساعدتكم في تحقيق أهدافكم الرياضية سواء كنتم مبتدئين أو محترفين </h2>
+            <h2>برامج تدريب مخصصة: نقدم خططًا تدريبية مصممة خصيصًا لتلبية احتياجاتكم الفردية مما يضمن لكم نتائج ملموسة </h2>
+            <h2>أجواء تنافسية: استمتعوا ببيئة محفزة حيث يمكنكم تحدي أنفسكم وتحقيق أفضل ما لديكم</h2>
+            <img src="نادي الرجال1.jpg" alt="نادي رجال" class="section-image"width="800" height="600"> 
+            <img src="نادي رجال2.jpg" alt="نادي رجال" class="section-image"width="800" height="600"> 
+            <h2>النادي الثاني للنساء: هذا النادي هو وجهتكم المثالية حيث يركز على تقديم بيئة مريحة وملهمة للنساء يتميز بتصميمه العصري ومرافقه الفاخرة</h2>
+            <h2>مميزات نادي النساء </h2>
+            <h2>فصول متنوعة: نقدم مجموعة شاملة من الفصول مثل اليوغا والبيلاتس وتمارين القوة التي تناسب جميع المستويات</h2>
+            <h2>أجواء مريحة: يوفر النادي أجواءً هادئة تساعدكم على الاسترخاء وتجديد النشاط بعيدًا عن ضغوط الحياة اليومية</h2>
+            <h2>أنشطة اجتماعية: انضموا إلى فعاليات النادي الاجتماعية، حيث يمكنكم التعرف على أصدقاء جدد ومشاركة تجاربكم الرياضية في بيئة داعمة</h2>
+            <img src="نادي نساء.WEBP" alt="نادي نساء" class="section-image"width="800" height="600">
+            <img src="نادي نساء1.WEBP" alt="نادي نساء" class="section-image"width="800" height="600">   
+
+        </div>
+    </div>
+
+    <div class="container" id="packages">
+        <h2>نقدم مجموعة متنوعة من الحزم</h2>  
+    <h2>إقامة كاملة لمدة خمس ليالٍ في جناح فاخر </h2>
+    <img src="غرف فاخرة.webp" alt="جناح فاخر" width="900" height="700">
+    <h2> خمس جولات - 18 حفرة</h2>
+    <img src="حفرة.jpg" alt="جولات" width="900" height="700">
+    <h2>جولة واحدة مضمونة في ملعب "سي فيو" الشهير</h2>
+    <img src="سي فيو مجاني.jpg" alt="سي فيو4" width="900" height="700">   
+    <h2>جلسة تدريب رقمية مجانية</h2>
+    <img src="تدريب غولف.jpg" alt="تدريب مجاني" width="900" height="700"> 
+    <h2>الجولة الثلاثية</h2>
+    <h2>إقامة لمدة ليلتين مع وجبة إفطار</h2>
+    <img src="افطار في الفندق.jpeg" alt="وجبه افطار" width="900" height="700"> 
+    <h2>تاجير مجاني للعربات</h2>
+    <img src="عربات.WEBP" alt="تاجير عربات" width="900" height="700"> 
+    <h2>خصم20% لمتجر المحترفين </h2>
+    <img src="خصم المتجر.jpg" alt="خصم المتجر" width="900" height="700"> 
+
+   
+    <h2>استراحة استجمام</h2>
+    <h2> إقامة لليلة واحدة مع وجبة إفطار كاملة</h2>
+    <img src="افطار في الفندق.jpeg" alt="ليله" width="900" height="700">
+    <h2>تناول العشاء في اي مطعم من المنتجع</h2>
+    <img src="مطاعم المنتجع.jpg" alt="طعام المنتجع" width="900" height="700">   
+    <h2>الوصول الى الملاعب واستبعاد ملعب سي فيو </h2>
+    <img src="ملاعب.jpg" alt="ملاعب" width="900" height="700">   
+
+ <h2>تتوفر الحزم المخصصة للفعاليات المؤسسية والإقامات الطويلة</h2>
+</div>
+
+
+    <div class="container" id="activities">
+        <h2>الأنشطة</h2>
+        <h2>نقدم لكم مجموعة من الأنشطة مثل ساحة تدريب مضاءة ودروس جولف</h2>
+        <h2>ساحة تدريب مضائة بانوار الكشافه :استمتع باللعب في أي وقت من اليوم في ساحة التدريب المضاءة حيث يمكنك تحسين مهاراتك بأجواء مريحة وآمنة</h2>
+        <img src="جولف ليلي.jpeg" alt="ساحه جولف ليلية"  width="900" height="700"> 
+        <h2>دروس الجولف :تعلم من أفضل المدربين في دروس مخصصة تناسب جميع المستويات مما يزيد من ثقتك وأدائك في الملعب    </h2>
+        <img src="دروس جولف2.jpg" alt="دروس"  width="900" height="700"> 
+        <h2>التدريب الرقمي:استخدم التقنيات الحديثة لتحليل أدائك وتحسين مهاراتك مع ملاحظات فورية تساعدك على التطور </h2>
+        <img src="جولف رقمي.webp" alt="تدريب رقمي"  width="900" height="700"> 
+        <h2>خدمة المساعدة على حمل ادوات الجولف :دع فريقنا المحترف يتولى حمل أدواتك حتى تتمكن من التركيز على الاستمتاع باللعبة  </h2>
+       <img src="مساعده جولف.jpg" alt="ادوات الجولف" width="900" height="700" > 
+
+    </div>
+
+    <div class="container" id="Hotels">
+        <h2>الإقامة في الفنادق</h2>
+        <h2>اختر من بين مجموعة متنوعة من الفنادق ما يناسبك :</h2>
+            <video width="600" height="600" controls>
+                <source src="فنادق.mp4" type="video/mp4">
+                <source src="movie.ogg" type="video/ogg">
+              Your browser does not support the video tag.
+              </video>
+        <div class="sticky-buttons">
+            <button class="button" onclick="toggleDetails('luxurySuite')">جناح فاخر</button>
+            <button class="button" onclick="toggleDetails('deluxeRoom')">غرفة ديلوكس</button>
+            <button class="button" onclick="toggleDetails('standardRoom')">غرفة عادية</button>
+        </div>
+        <div class="hotel-details" id="luxurySuite">
+
+    
+            <h3>غرفة واسعة مع إطلالات رائعة</h3>
+            <h3 class="price">السعر: 200 يورو لليلة</h3>
+            <img src="اطلالات فاخرة.jpg" alt="جناح فاخر"width="900" height="700">
+        </div>
+
+        <div class="hotel-details" id="deluxeRoom">
+                   <h3 >غرفة مريحة مع جميع وسائل الراحة</h3>
+            <h3 class="price">السعر: 150 يورو لليلة</h3>
+            <img src="غرف عادية.jpg" alt="غرفة ديلوكس"width="900" height="700">
+        </div>
+
+        <div class="hotel-details" id="standardRoom">
+            <h3>غرفة مريحة بسعر معقول</h3>
+            <h3 class="price">السعر: 100 يورو لليلة</h3>
+            <img src="غرف رخيصة.webp" alt="غرفة عادية"width="900" height="700">
+        </div>
+    </div>
+
+    <div class="container" id="Restaurants">
+        <h2>المطاعم والمقاهي</h2>
+        <h3>اختر المطاعم والمقاهي على حسب ما تحتاج :</h3>
+
+        <div class="sticky-buttons">
+            <button class="button" onclick="toggleDetails('seaViewRestaurant')">مطاعم</button>
+            <button class="button" onclick="toggleDetails('golfCafe')">مقاهي</button>
+        </div>
+
+        <div class="restaurant-details" id="seaViewRestaurant">
+            <h3> مطعم الأطباق العالمية </h3>
+            <h3> يقدم مجموعة متنوعة من الأطباق من مختلف الثقافات مثل الإيطالية والآسيوية </h3>
+            <h3 class="price">السعر: من 15 إلى 30 يورو </h3>
+            <img src="اطباق عالمية.jpg" alt="مطعم سي فيو" width="900" height="700">
+
+            <h3>مطعم الأطباق البحرية </h3>
+            <h3>يُعرف بتقديم المأكولات البحرية الطازجة مثل الأسماك المشوية والمحار </h3>
+            <h3 class="price">السعر: من 20 إلى 40 يورو </h3>
+            <img src="اطباق بحرية.jpg" alt="مطعم سي فيو" width="900" height="700">
+
+            <h3>مطعم الحلويات والقهوة</h3>
+            <h3> يقدم مجموعة شهية من الحلويات والقهوة المحمصة بعناية </h3>
+            <h3 class="price">السعر: من 5 إلى 15 يورو </h3>
+            <img src="اطباق حلوة.jpg" alt="مطعم سي فيو" width="900" height="700">
+            <br>
+            <video width="600" height="600" controls>
+                <source src="مطاعم.mp4" type="video/mp4">
+                <source src="movie.ogg" type="video/ogg">
+              Your browser does not support the video tag.
+              </video>
+
+
+        </div>
+
+        <div class="restaurant-details" id="golfCafe">
+            <h3>مقهى القهوةالفاخرة</h3>
+            <h3>يقدم هذا المقهى مجموعة متنوعة من أنواع القهوة المحمصة بعناية بالإضافة إلى مشروبات مثل اللاتيه والكابتشينو كما يوفر أيضًا خيارات من الكعك والمخبوزات الطازجة   </p>
+            <h3 class="price">السعر: من 3 إلى 7 يورو </h3>
+            <img src="مقهى قهوة.jpg" alt="مقهى الجولف" width="900" height="700">
+
+            <h3>مقهى الحلويات التقليدية</h3>
+            <h3>يتميز بتقديم الحلويات المحلية التقليدية مثل الباستيل دي ناتا والكعك الإسفنجي يُعتبر المكان المثالي لعشاق الحلويات مع كوب من الشاي أو القهوة </h3>
+            <h3 class="price">السعر: من 2 إلى 6 يورو</h3>
+            <img src="مقهى حلويات.jpg" alt="مقهى الجولف" width="900" height="700">
+
+            <h3>مقهى الاجواء العائليه</h3>
+            <h3>يوفر أجواء ودية للعائلات مع قائمة تشمل مشروبات مثل العصائر الطازجة والشوكولاتة الساخنة بالإضافة إلى وجبات خفيفة مثل السندويشات والسلطات </h3>
+            <h3 class="price">السعر: من 5 إلى 12 يورو</h3>
+            <img src="مقهى عائلي.jpg" alt="مقهى الجولف" width="900" height="700">
+           <br>
+            <video width="600" height="600" controls>
+                <source src="المطاعم والمقاهي.mp4" type="video/mp4">
+                <source src="movie.ogg" type="video/ogg">
+              Your browser does not support the video tag.
+              </video>
+        
+        </div>
+    </div>
+      
+
+    <div class="container" id="store">
+        <h2>متجر للمحترفين</h2>
+        <h3>يقدم متجر هول إن ون مجموعة من المعدات والملابس الخاصة بالجولف:</h3>
+
+        <div class="product">
+            <h1>عصا جولف محترفة</h1>
+            <h3>عصا الجولف الممتازة مصنوعة من مواد خفيفة وقوية توفر دقة وضربات قوية مثالية لجميع المستويات سواء كنت مبتدئًا أو محترفًا تصميم مريح يضمن قبضة قوية وتحكم أفضل أثناء اللعب </h3>
+            <h3 class="price">السعر: 150 يورو</h3>
+                        <img src="عصا جولف.jpg" alt="عصا جولف محترفة"width="900" height="700">
+
+        </div>
+
+        <div class="product">
+            <h1>كرات جولف</h1>
+            <h3>مجموعة من الكرات المخصصة للجولف: مصنوعة من مواد عالية الجودة مع تقنيات مبتكرة لتحسين المسافة والدقة تناسب جميع المستويات، مثالية للمبتدئين والمحترفين </h3>
+            <h3 class="price">السعر: 20 يورو</h3>
+                        <img src="كرات جولف.jpg" alt="كرات جولف"  width="900" height="700">
+
+        </div>
+
+        <div class="product">
+            <h1>ملابس جولف</h1>
+            <h3>ملابس مريحة وعصرية للجولف أقمشة تنفسية وخفيفة توفر راحة أثناء اللعب تشمل قمصان وسراويل مقاومة للرطوبة متوفرة بألوان متنوعة </h3>
+            <h3 class="price">السعر: 50 يورو</h3>
+                        <img src="ملابس جولف.jpg" alt="ملابس جولف"width="900" height="700">
+
+        </div>
+
+        <div class="product">
+            <h1>حقائب جولف</h1>
+            <h3>حقائب مخصصة لحمل أدوات الجولف مصممة لحمل الأدوات بشكل مريح وآمن مع جيوب متعددة وأشرطة قابلة للتعديل مصنوعة من مواد قوية ومقاومة للماء  </h3>
+            <h3 class="price">السعر: 80 يورو</h3>
+                        <img src="حقائب.avif"    alt="حقائب جولف"   width="900" height="700"    >
+
+        </div>
+
+        <div class="product">
+            <h1>أحذية جولف</h1>
+            <h3>أحذية مريحة وعملية للجولف توفر دعمًا وثباتًا أثناء اللعب مع تصميمات عصرية ونعل مضاد للانزلاق مصنوعة من مواد تسمح بتهوية القدم  </h3>
+            <h3 class="price">السعر: 100 يورو</h3>
+                        <img src="احذية جولف.avif" alt="أحذية جولف " width="900" height="700">
+
+        </div>
+    </div>
+
+    <div class="container" id="contact">
+        <h2>تواصلوا معنا</h2>
+        <div class="contact-container">
+            <form id="contactForm" class="contact-form" onsubmit="return sendMessage();">
+                <p>للاستفسارات عن المنتجع او خدماتنا تواصلو معنا على هاذا الرقم </p>
+                <p>0799486320</p>
+                <p>او ارسل لنا على البريد الالكتروني من خلال :</p>
+                <label for="name">الاسم:</label>    
+                <input type="text" id="name" name="name" required>
+                
+                <label for="email">البريد الإلكتروني:</label>
+                <input type="email" id="email" name="email" required>
+                
+                <label for="message">الرسالة:</label>
+                <textarea id="message" name="message" required></textarea>
+                
+                <button type="submit">إرسال</button>
+            </form>
+            <div class="notification" id="notification">
+                شكرًا لتعليقك! سنرد عليكم قريبًا
+            </div>
+        </div>
+    </div>
+
+    <footer>
+            <div class="contact-bar">
+                <p>تواصلوا معنا على حسابات مواقع التواصل الاجتماعي:</p> <br>
+                
+                <a href="https://www.facebook.com" target="_blank">
+                    <img src="فيسبوك.png" alt="فيسبوك" width="40" height="40">
+                    
+                </a>
+                <br>
+        
+                <a href="https://www.twitter.com" target="_blank">
+                    <img src="تويتر.png" alt="تويتر" width="40" height="40">
+                    
+                </a>
+                <br>
+        
+                <a href="https://www.instagram.com" target="_blank">
+                    <img src="انستغرام.jpg" alt="إنستغرام" width="40" height="40">
+                    
+                </a>
+                <br>
+                
+            </div>
+            </footer>
+
+    <script>
+            function showSection(sectionId) {
+                // إخفاء جميع الأقسام
+                const sections = document.querySelectorAll('.container');
+                sections.forEach(section => {
+                    section.classList.remove('active');
+                });
+                // إظهار القسم المحدد
+                document.getElementById(sectionId).classList.add('active');
+            }
+    
+            function toggleDetails(detailId) {
+                const details = document.querySelectorAll('.hotel-details, .restaurant-details');
+                details.forEach(detail => {
+                    if (detail.id === detailId) {
+                        detail.style.display = detail.style.display === 'none' ? 'block' : 'none';
+                    } else {
+                        detail.style.display = 'none';
+                    }
+                });
+            }
+    
+            function sendMessage() {
+                event.preventDefault(); 
+    
+                document.getElementById('notification').style.display = 'block';
+    
+                document.getElementById('contactForm').reset();
+    
+                return false; 
+            }
+            let fontSize = 16; 
+    
+            function changeFontSize(change) {
+                fontSize += change;
+                document.body.style.fontSize = fontSize + 'px';
+        }
+        function searchContent() {
+            const input = document.getElementById('searchInput').value.toLowerCase();
+            const sections = ['الرئيسية', 'نبذة عنا', 'المنتجع', 'المرافق', 'الحزم', 'الانشطة', 'الفنادق', 'المطاعم والمقاهي', 'متجر المحترفين', 'تواصلو معنا'];
+        
+            const foundSection = sections.find(section => section.includes(input));
+            
+            if (foundSection) {
+                showSection(foundSection);  
+            } else {
+                alert( );
+            }
+        }
+        function toggleHighContrast() {
+            document.body.classList.toggle('high-contrast');
+        }    
+    
+           
+        </script>
+</body>
+</html>
